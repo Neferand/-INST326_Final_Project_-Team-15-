@@ -254,3 +254,4 @@ basement_hall.add_next(2, supply_room)
 
 # supply room leads to vault
 supply_room.add_next(1, vault_door)
+vault_door.next_scenes[3].add_next(1, approach)
