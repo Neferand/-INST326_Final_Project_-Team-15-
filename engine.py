@@ -41,7 +41,8 @@ class Scene:
                 print("That path isn't available yet.")
                 continue
             next_scene = self.next_scenes[pick]
-            next_scene.on_enter(player)
+            if next_scene is not None:
+                next_scene.on_enter(player)
             return next_scene
 
 class ChallengeScene(Scene):
