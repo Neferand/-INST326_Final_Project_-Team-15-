@@ -24,7 +24,7 @@ class Scene:
 
     def on_enter(self, player):
     """ Called when player enters this scene."""
-    pass
+        pass
 
     def get_choice(self,player):
         while True:
